@@ -4,7 +4,8 @@ An inventory forecasting and supplier performance tool for supply chain analytic
 
 **Live demo:**(https://supplyiq-pucblclappcdrwxzucx45bh.streamlit.app/) 
 
-![SupplyIQ]<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/cdc15b2b-c3e8-4b23-a6a9-71cd8931be81" />
+![SupplyIQ]<img width="1911" height="900" alt="image" src="https://github.com/user-attachments/assets/05b260ea-7fa8-4acf-89e6-69b87f6745b1" />
+
 
 
 
